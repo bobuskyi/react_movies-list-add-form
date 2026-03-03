@@ -15,6 +15,7 @@ If you want to test your page you can get the first image from a [movie page](ht
 reinitialize the form);
 
 ## (Optional) Advanced validation
+
 Implement the ability to add custom validation callback to the `TextField`.
 Check if `imgUrl` and `imdbUrl` are valid URLs (you can use the next regex)
 
@@ -23,6 +24,7 @@ const pattern = /^((([A-Za-z]{3,9}:(?:\/\/)?)(?:[-;:&=+$,\w]+@)?[A-Za-z0-9.-]+|(
 ```
 
 ## Instructions
+
 - Install Prettier Extention and use this [VSCode settings](https://mate-academy.github.io/fe-program/tools/vscode/settings.json) to enable format on save.
 - Implement a solution following the [React task guideline](https://github.com/mate-academy/react_task-guideline#react-tasks-guideline).
 - Use the [React TypeScript cheat sheet](https://mate-academy.github.io/fe-program/js/extra/react-typescript).
